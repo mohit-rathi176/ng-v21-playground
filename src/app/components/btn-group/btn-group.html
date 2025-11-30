@@ -1,0 +1,6 @@
+<div class="p-2 inline-flex gap-2 rounded-sm bg-slate-400">
+	@for (option of options(); track option) {
+		@let isActive = option.value == value();
+		<button type="button" (click)="select(option.value)" class="p-2 border border-none rounded-sm outline-none cursor-pointer" [ngClass]="[isActive ? 'bg-slate-100' : 'bg-slate-400', isActive ? 'text-slate-600' : 'text-white']">{{ option.label }}</button>
+	}
+</div>
